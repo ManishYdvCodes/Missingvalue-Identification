@@ -1,0 +1,6 @@
+column,dtype,missing_count,missing_pct,non_missing_count
+petal_width_cm,float64,18,12.0,132
+sepal_width_cm,float64,12,8.0,138
+sepal_length_cm,float64,4,2.67,146
+species,str,3,2.0,147
+petal_length_cm,float64,0,0.0,150
